@@ -15,7 +15,7 @@ CHECK = """()=>{const out=[];for(const s of withLang(()=>sheetList().map(x=>({or
  out.push([s.title,bad,Math.round(w*10)/10]);d.remove()}return out}"""
 async def main():
     async with async_playwright() as p:
-        b = await p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])
+        b = await p.chromium.launch(executable_path=__import__('os').environ.get('CHROME_PATH', '/usr/bin/google-chrome'), args=['--no-sandbox'])
         pg = await b.new_page(viewport={'width':1500,'height':950}, accept_downloads=True)
         errs=[]; pg.on('pageerror', lambda e: errs.append(str(e)))
         await pg.goto(APP)

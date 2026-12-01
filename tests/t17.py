@@ -10,12 +10,12 @@ print(subprocess.run(['node',B+'/server/cli.mjs','init'],env=env,capture_output=
 srv=subprocess.Popen(['node',B+'/server/server.mjs'],env=env,stdout=subprocess.PIPE,stderr=subprocess.STDOUT); time.sleep(1.2)
 async def main():
     async with async_playwright() as p:
-        b = await p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])
+        b = await p.chromium.launch(executable_path=__import__('os').environ.get('CHROME_PATH', '/usr/bin/google-chrome'), args=['--no-sandbox'])
         pg = await b.new_page(viewport={'width':1500,'height':900}, accept_downloads=True)
         errs=[]; pg.on('pageerror', lambda e: errs.append(str(e))); pg.on('console', lambda m: errs.append('console:'+m.text) if m.type=='error' else None)
         await pg.goto('http://localhost:18555/'); await pg.wait_for_timeout(1500)
         print('url', pg.url); await pg.screenshot(path='../h1.png')
-        await pg.fill('#login','User'); await pg.fill('#password','wrong-wrong'); await pg.click('#btn'); await pg.wait_for_timeout(800)
+        await pg.fill('#login','User'); await pg.fill('#password','wrong-wrong'); await pg.click('#btn'); await pg.wait_for_selector('#btn:not([disabled])')
         print('msg', await pg.inner_text('#msg'))
         await pg.fill('#password','Us3r-Strong-Pass-42'); await pg.click('#btn'); await pg.wait_for_url('http://localhost:18555/'); await pg.wait_for_timeout(1200)
         print('who', (await pg.inner_text('#who')).replace('\n',' | '))

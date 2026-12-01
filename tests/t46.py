@@ -43,7 +43,7 @@ async def main():
     job = json.loads(body)['id']
     print('задание', job, 'поставлено ботом')
     async with async_playwright() as p:
-        b = await p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])
+        b = await p.chromium.launch(executable_path=__import__('os').environ.get('CHROME_PATH', '/usr/bin/google-chrome'), args=['--no-sandbox'])
         pg = await b.new_page(viewport={'width': 1500, 'height': 900})
         errs = []; pg.on('pageerror', lambda e: errs.append(str(e)))
         await pg.goto(BASE + '/login')
