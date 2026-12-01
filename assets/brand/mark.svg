@@ -1,0 +1,41 @@
+<!-- © 2026 David Sichynava Все права защищены. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>4meter</title>
+  <defs>
+    <linearGradient id="gm" gradientUnits="userSpaceOnUse" x1="16" y1="112" x2="112" y2="16">
+      <stop offset="0" stop-color="#1b4fd8"/><stop offset="1" stop-color="#12b3e6"/>
+    </linearGradient>
+    <linearGradient id="fm" gradientUnits="userSpaceOnUse" x1="0" y1="16" x2="0" y2="112">
+      <stop offset="0" stop-color="#12b3e6"/><stop offset=".55" stop-color="#1b4fd8"/><stop offset="1" stop-color="#1b4fd8" stop-opacity=".25"/>
+    </linearGradient>
+    <linearGradient id="pm" gradientUnits="userSpaceOnUse" x1="20" y1="100" x2="112" y2="20">
+      <stop offset="0" stop-color="#1b4fd8" stop-opacity=".05"/><stop offset=".5" stop-color="#1b4fd8" stop-opacity=".42"/><stop offset="1" stop-color="#12b3e6" stop-opacity=".78"/>
+    </linearGradient>
+    <linearGradient id="qm" gradientUnits="userSpaceOnUse" x1="124" y1="30" x2="60" y2="120">
+      <stop offset="0" stop-color="#12b3e6" stop-opacity=".62"/><stop offset="1" stop-color="#1b4fd8" stop-opacity=".02"/>
+    </linearGradient>
+    <linearGradient id="rm" gradientUnits="userSpaceOnUse" x1="16" y1="84" x2="64" y2="124">
+      <stop offset="0" stop-color="#12b3e6" stop-opacity=".55"/><stop offset="1" stop-color="#1b4fd8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="om" gradientUnits="userSpaceOnUse" cx="76" cy="66" r="50">
+      <stop offset="0" stop-color="#12b3e6" stop-opacity=".42"/><stop offset=".6" stop-color="#1b4fd8" stop-opacity=".14"/><stop offset="1" stop-color="#1b4fd8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="bm" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3.2"/></filter>
+    <filter id="sm" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+  </defs>
+  <circle cx="76" cy="66" r="50" fill="url(#om)" filter="url(#sm)"/>
+  <path d="M88 16 L126 58 L88 114 Z" fill="url(#qm)" filter="url(#bm)"/>
+  <path d="M16 84 L60 124 L112 84 Z" fill="url(#rm)" filter="url(#bm)"/>
+  <path d="M88 16 L16 84 H88 Z" fill="url(#pm)" filter="url(#bm)"/>
+  <path d="M88 16 L16 84 H88 Z" fill="url(#gm)" fill-opacity=".30"/>
+  <rect x="16" y="72" width="72" height="40" fill="url(#gm)" fill-opacity=".14"/>
+  <path d="M88 16 L104 30 L88 84 Z" fill="#ffffff" fill-opacity=".16"/>
+  <path d="M4 84 H16 M124 84 H112 M88 4 V16 M88 124 V112" stroke="#1b4fd8" stroke-width="1.6" stroke-opacity=".55" fill="none"/>
+  <path d="M88 16 V112" stroke="url(#fm)" stroke-width="7" fill="none"/>
+  <path d="M16 84 H112" stroke="url(#gm)" stroke-width="7" fill="none"/>
+  <path d="M88 16 L16 84" stroke="url(#gm)" stroke-width="7" fill="none"/>
+  <path d="M88 13 V112 M16 81.5 H112 M88 13 L16 81.5" stroke="#ffffff" stroke-width="1.2" stroke-opacity=".4" fill="none"/>
+  <path d="M77 16 H99 M77 112 H99 M16 73 V95 M112 73 V95" stroke="#1b4fd8" stroke-width="3.5" stroke-opacity=".8" fill="none"/>
+  <circle cx="16" cy="84" r="13" fill="none" stroke="#ff3b30" stroke-width="1.6" stroke-opacity=".55"/>
+  <circle cx="16" cy="84" r="8" fill="#ff3b30" stroke="#ffffff" stroke-width="2.4"/>
+</svg>

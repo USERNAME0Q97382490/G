@@ -1,0 +1,18 @@
+{
+  "name": "4meter",
+  "version": "12.14.0",
+  "private": true,
+  "description": "4meter — замер помещений: Leica DXF → обмерочный план, развёртки, 3D, PDF. Без сторонних зависимостей.",
+  "author": "David Sichynava",
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "build": "python3 build.py",
+    "build:zip": "python3 build.py --zip",
+    "start": "node --disable-warning=ExperimentalWarning server/server.mjs",
+    "init-users": "node --disable-warning=ExperimentalWarning server/cli.mjs init",
+    "test:server": "node tests/server.test.mjs",
+    "test:core": "node tests/t1.js"
+  },
+  "dependencies": {}
+}

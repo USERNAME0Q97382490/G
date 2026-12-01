@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<!-- © 2026 David Sichynava Все права защищены. -->
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>4meter — Вход</title>
+<link rel="icon" type="image/svg+xml" href="/assets/brand/favicon.svg"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="/login.css">
+</head>
+<body>
+<div class="brand"><img src="/assets/brand/mark-dark.svg" alt="" width="30" height="30"><span>4meter</span></div>
+
+<main class="stage">
+  <section class="gallery" aria-label="Примеры работ">
+    <div class="g-frame">
+      <img id="gImg" src="/assets/gallery/01-plan.jpg" alt="">
+      <button class="g-nav g-prev" id="gPrev" type="button" aria-label="Предыдущее">‹</button>
+      <button class="g-nav g-next" id="gNext" type="button" aria-label="Следующее">›</button>
+    </div>
+    <div class="g-cap"><span id="gCap">Обмерочный план</span><span id="gDots" class="g-dots"></span></div>
+  </section>
+
+  <form class="card" id="form" autocomplete="on" novalidate>
+    <h1 class="title"><img src="/assets/brand/logo-dark.svg" alt="4meter" width="300" height="97"></h1>
+    <div class="subtitle">замер · план · 3D</div>
+    <div class="rule"><span class="pt"></span></div>
+
+    <div class="field">
+      <label for="login">Логин</label>
+      <div class="input-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        <input id="login" name="login" type="text" placeholder="Admin или User" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="40" required>
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="password">Пароль</label>
+      <div class="input-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        <input id="password" name="password" type="password" placeholder="••••••••" autocomplete="current-password" maxlength="256" required>
+        <button type="button" class="eye" id="eye" aria-label="Показать пароль">👁</button>
+      </div>
+    </div>
+
+    <div class="row">
+      <label class="remember"><input type="checkbox" id="remember"><span>Запомнить меня</span></label>
+      <a href="#" class="forgot" id="forgot">Забыли пароль?</a>
+    </div>
+
+    <div class="msg" id="msg" role="alert" aria-live="polite"></div>
+    <button type="submit" class="btn" id="btn">Войти</button>
+
+    <div class="footer">DXF&nbsp;·&nbsp;План&nbsp;·&nbsp;<b>3D</b></div>
+  </form>
+</main>
+
+<div class="foot-badge">© 2026 David Sichynava · v {{VERSION}}</div>
+<script src="/login.js"></script>
+</body>
+</html>

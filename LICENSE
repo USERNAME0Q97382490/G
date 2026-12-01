@@ -1,0 +1,99 @@
+4meter — PROPRIETARY SOFTWARE LICENSE
+
+© 2026 David Sichynava. All rights reserved. (Все права защищены.)
+
+Translations: Russian — LICENSE.ru.md; Georgian — LICENSE.ka.md.
+In case of any discrepancy between language versions, this English text prevails.
+
+1. DEFINITIONS
+   "Software" means the program 4meter, including its source code, build scripts,
+   server, documentation, logo, graphics and all other materials in this repository
+   or distribution. "Licensor" means David Sichynava. "You" means any person or
+   entity that obtains or accesses a copy of the Software.
+
+2. OWNERSHIP
+   The Software is the exclusive property of the Licensor and is protected by
+   copyright law and international treaties. No title or ownership is transferred
+   to You. All rights not expressly granted in this License are reserved.
+   The name "4meter" and the 4meter logo belong to the Licensor; no trademark
+   license is granted.
+
+3. PERMISSION TO VIEW ONLY
+   If the Software is published in a public repository, You may read the source
+   code and, to the extent provided by the terms of that hosting platform
+   (e.g. GitHub Terms of Service), fork the repository inside that platform,
+   solely for reading and personal evaluation of the code. This is not a license
+   to run, deploy or use the Software for any other purpose.
+
+4. USE ONLY BY AGREEMENT
+   Any use of the Software beyond viewing — including installing, running,
+   deploying, copying, or using it in a business — requires a separate written
+   agreement or written permission from the Licensor.
+
+5. RESTRICTIONS
+   Without the Licensor's prior written permission You must not:
+   (a) copy, reproduce, publish, distribute, sublicense, sell, rent, lease or lend
+       the Software or any part of it;
+   (b) modify, adapt, translate or create derivative works based on the Software;
+   (c) decompile, reverse engineer or attempt to extract the algorithms of the
+       Software, except to the extent that mandatory law permits despite this
+       restriction;
+   (d) remove or alter copyright notices, the name or the logo;
+   (e) use the Software, its source code, algorithms or design to develop a
+       competing or substantially similar product;
+   (f) offer the Software, or functionality of it, to third parties as a hosted
+       or online service;
+   (g) use the Software or any part of it to train, fine-tune or evaluate machine
+       learning models, or for text and data mining or dataset creation;
+   (h) use the name "4meter" or the logo in a way that suggests affiliation with
+       or endorsement by the Licensor.
+
+6. YOUR DATA AND OUTPUTS
+   The Licensor claims no rights in the data You process with the Software
+   (DXF files, projects, photographs) or in the documents You produce with it
+   (plans, drawings, PDF, DXF, SVG, 3D exports); they remain Yours or Your
+   clients'. The Software's own name, logo and code embedded in outputs remain
+   the property of the Licensor.
+
+7. THIRD-PARTY NAMES
+   Leica, DISTO, Rhino, Bazis-Mebelshchik and other product names are trademarks
+   of their respective owners. They are mentioned only to describe file-format
+   compatibility. The Software is not affiliated with, sponsored or endorsed by
+   those owners.
+
+8. CONTRIBUTIONS
+   If You submit code, text, graphics or other material to the Software
+   (e.g. a pull request), You confirm that You have the right to do so and grant
+   the Licensor a perpetual, worldwide, irrevocable, royalty-free, sublicensable
+   license to use, modify, publish and distribute that material as part of the
+   Software or otherwise. The Licensor is not obliged to accept contributions.
+
+9. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+   PURPOSE, ACCURACY AND NON-INFRINGEMENT. The Software automates the processing
+   of measurement data; all dimensions, areas, heights and drawings it produces
+   must be verified on site before any design, manufacturing, ordering or
+   construction decisions are made.
+
+10. LIMITATION OF LIABILITY
+   To the maximum extent permitted by law, the Licensor is not liable for any
+   indirect, incidental or consequential damages, loss of profit, loss of data,
+   or costs of materials, manufacturing, rework or installation arising from the
+   use of or inability to use the Software. The Licensor's total liability shall
+   not exceed the amount You paid for the Software, or zero if You paid nothing.
+   Nothing in this License excludes liability that cannot be excluded by law.
+
+11. TERMINATION
+   This License terminates automatically if You breach it. Upon termination You
+   must stop all use and delete all copies of the Software in Your possession.
+   Sections 2, 5, 6, 9, 10 and 12 survive termination.
+
+12. GOVERNING LAW
+   This License is governed by the law of Georgia. Disputes are subject to the
+   exclusive jurisdiction of the courts of Tbilisi, Georgia, unless mandatory law
+   provides otherwise.
+
+13. CONTACT
+   For permissions and agreements, contact the Licensor through the contact
+   details published in the Licensor's repository profile.

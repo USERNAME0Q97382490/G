@@ -1,0 +1,11 @@
+# © 2026 David Sichynava Все права защищены.
+# /etc/systemd/system/4meter-backup.timer — каждый день в 03:30
+[Unit]
+Description=Ежедневная копия базы «4meter»
+
+[Timer]
+OnCalendar=*-*-* 03:30:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

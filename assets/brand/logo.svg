@@ -1,0 +1,49 @@
+<!-- © 2026 David Sichynava Все права защищены. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 136" width="422" height="136">
+  <title>4meter</title>
+  <defs>
+    <linearGradient id="gl" gradientUnits="userSpaceOnUse" x1="16" y1="112" x2="112" y2="16">
+      <stop offset="0" stop-color="#1b4fd8"/><stop offset="1" stop-color="#12b3e6"/>
+    </linearGradient>
+    <linearGradient id="fl" gradientUnits="userSpaceOnUse" x1="0" y1="16" x2="0" y2="112">
+      <stop offset="0" stop-color="#12b3e6"/><stop offset=".55" stop-color="#1b4fd8"/><stop offset="1" stop-color="#1b4fd8" stop-opacity=".25"/>
+    </linearGradient>
+    <linearGradient id="pl" gradientUnits="userSpaceOnUse" x1="20" y1="100" x2="112" y2="20">
+      <stop offset="0" stop-color="#1b4fd8" stop-opacity=".05"/><stop offset=".5" stop-color="#1b4fd8" stop-opacity=".42"/><stop offset="1" stop-color="#12b3e6" stop-opacity=".78"/>
+    </linearGradient>
+    <linearGradient id="ql" gradientUnits="userSpaceOnUse" x1="124" y1="30" x2="60" y2="120">
+      <stop offset="0" stop-color="#12b3e6" stop-opacity=".62"/><stop offset="1" stop-color="#1b4fd8" stop-opacity=".02"/>
+    </linearGradient>
+    <linearGradient id="rl" gradientUnits="userSpaceOnUse" x1="16" y1="84" x2="64" y2="124">
+      <stop offset="0" stop-color="#12b3e6" stop-opacity=".55"/><stop offset="1" stop-color="#1b4fd8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ol" gradientUnits="userSpaceOnUse" cx="76" cy="66" r="50">
+      <stop offset="0" stop-color="#12b3e6" stop-opacity=".42"/><stop offset=".6" stop-color="#1b4fd8" stop-opacity=".14"/><stop offset="1" stop-color="#1b4fd8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="bl" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3.2"/></filter>
+    <filter id="sl" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+  </defs>
+  <circle cx="76" cy="66" r="50" fill="url(#ol)" filter="url(#sl)"/>
+  <path d="M88 16 L126 58 L88 114 Z" fill="url(#ql)" filter="url(#bl)"/>
+  <path d="M16 84 L60 124 L112 84 Z" fill="url(#rl)" filter="url(#bl)"/>
+  <path d="M88 16 L16 84 H88 Z" fill="url(#pl)" filter="url(#bl)"/>
+  <path d="M88 16 L16 84 H88 Z" fill="url(#gl)" fill-opacity=".30"/>
+  <rect x="16" y="72" width="72" height="40" fill="url(#gl)" fill-opacity=".14"/>
+  <path d="M88 16 L104 30 L88 84 Z" fill="#ffffff" fill-opacity=".16"/>
+  <path d="M4 84 H16 M124 84 H112 M88 4 V16 M88 124 V112" stroke="#1b4fd8" stroke-width="1.6" stroke-opacity=".55" fill="none"/>
+  <path d="M88 16 V112" stroke="url(#fl)" stroke-width="7" fill="none"/>
+  <path d="M16 84 H112" stroke="url(#gl)" stroke-width="7" fill="none"/>
+  <path d="M88 16 L16 84" stroke="url(#gl)" stroke-width="7" fill="none"/>
+  <path d="M88 13 V112 M16 81.5 H112 M88 13 L16 81.5" stroke="#ffffff" stroke-width="1.2" stroke-opacity=".4" fill="none"/>
+  <path d="M77 16 H99 M77 112 H99 M16 73 V95 M112 73 V95" stroke="#1b4fd8" stroke-width="3.5" stroke-opacity=".8" fill="none"/>
+  <circle cx="16" cy="84" r="13" fill="none" stroke="#ff3b30" stroke-width="1.6" stroke-opacity=".55"/>
+  <circle cx="16" cy="84" r="8" fill="#ff3b30" stroke="#ffffff" stroke-width="2.4"/>
+  <g transform="translate(126 64)" fill="none" stroke="#0b2a4a" stroke-width="7" stroke-linejoin="miter" stroke-linecap="butt">
+    <path transform="translate(0 0)" d="M3.5 3.5 V44.5 M3.5 18.5 A15 15 0 0 1 18.5 3.5 H23.5 A15 15 0 0 1 38.5 18.5 V44.5 M38.5 18.5 A15 15 0 0 1 53.5 3.5 H58.5 A15 15 0 0 1 73.5 18.5 V44.5"/>
+    <path transform="translate(89 0)" d="M3.5 24 H41.5 V18.5 A15 15 0 0 0 26.5 3.5 H18.5 A15 15 0 0 0 3.5 18.5 V29.5 A15 15 0 0 0 18.5 44.5 H38"/>
+    <path transform="translate(146 0)" d="M17 -6 V32 A12.5 12.5 0 0 0 29.5 44.5 H38 M3.5 3.5 H34"/>
+    <path transform="translate(196 0)" d="M3.5 24 H41.5 V18.5 A15 15 0 0 0 26.5 3.5 H18.5 A15 15 0 0 0 3.5 18.5 V29.5 A15 15 0 0 0 18.5 44.5 H38"/>
+    <path transform="translate(253 0)" d="M3.5 3.5 V44.5 M3.5 20 A16.5 16.5 0 0 1 20 3.5 H32"/>
+  </g>
+  <path d="M126 126 H414" stroke="#1b4fd8" stroke-width="1.6" stroke-opacity=".7" fill="none"/><path d="M122 130 L130 122 M410 130 L418 122" stroke="#1b4fd8" stroke-width="2.2" stroke-opacity=".9" fill="none"/>
+</svg>

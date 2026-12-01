@@ -1,0 +1,13 @@
+# © 2026 David Sichynava Все права защищены.
+# /etc/systemd/system/4meter-backup.service — горячая копия базы, хранятся 30 последних
+[Unit]
+Description=Резервная копия базы «4meter»
+
+[Service]
+Type=oneshot
+User=fourmeter
+Group=fourmeter
+UMask=0077
+WorkingDirectory=/opt/4meter
+EnvironmentFile=/etc/4meter.env
+ExecStart=/bin/sh -c 'mkdir -p /var/lib/4meter/backup && /usr/bin/node --disable-warning=ExperimentalWarning server/cli.mjs backup /var/lib/4meter/backup/4meter-$(date +%%Y%%m%%d-%%H%%M).db && ls -1t /var/lib/4meter/backup/*.db | tail -n +31 | xargs -r rm --'

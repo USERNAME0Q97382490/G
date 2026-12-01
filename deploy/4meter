@@ -1,0 +1,9 @@
+#!/bin/sh
+# © 2026 David Sichynava Все права защищены.
+# /usr/local/bin/4meter — управление пользователями и базой (запускать от root).
+# Выполняет server/cli.mjs от пользователя fourmeter с настройками из /etc/4meter.env.
+set -e
+[ "$(id -u)" -eq 0 ] || { echo "Запустите от root: sudo 4meter $*"; exit 1; }
+set -a; . /etc/4meter.env; set +a
+cd /opt/4meter
+exec runuser -u fourmeter -- env DATA_DIR="$DATA_DIR" /usr/bin/node --disable-warning=ExperimentalWarning /opt/4meter/server/cli.mjs "$@"

@@ -1,0 +1,17 @@
+# © 2026 David Sichynava Все права защищены.
+# /etc/caddy/Caddyfile — HTTPS с автоматическим сертификатом Let's Encrypt
+# Замените plan.example.com на свой домен (A-запись домена → IP сервера Contabo)
+plan.example.com {
+	encode zstd gzip
+	request_body {
+		max_size 70MB
+	}
+	reverse_proxy 127.0.0.1:8080
+	header -Server
+	log {
+		output file /var/log/caddy/4meter.log {
+			roll_size 10MiB
+			roll_keep 10
+		}
+	}
+}

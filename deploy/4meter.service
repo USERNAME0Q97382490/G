@@ -1,0 +1,42 @@
+# © 2026 David Sichynava Все права защищены.
+# /etc/systemd/system/4meter.service — сервер «4meter» под отдельным пользователем, в «песочнице» systemd
+[Unit]
+Description=4meter — замер помещений, планы и 3D
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=fourmeter
+Group=fourmeter
+WorkingDirectory=/opt/4meter
+EnvironmentFile=/etc/4meter.env
+ExecStart=/usr/bin/node --disable-warning=ExperimentalWarning server/server.mjs
+Restart=on-failure
+RestartSec=3
+UMask=0077
+MemoryMax=1G
+# изоляция: код только для чтения, писать можно только в каталог базы
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/4meter
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectKernelLogs=true
+ProtectControlGroups=true
+ProtectClock=true
+ProtectHostname=true
+RestrictSUIDSGID=true
+RestrictRealtime=true
+RestrictNamespaces=true
+LockPersonality=true
+SystemCallArchitectures=native
+CapabilityBoundingSet=
+AmbientCapabilities=
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+
+[Install]
+WantedBy=multi-user.target
