@@ -24,7 +24,7 @@ rooms.forEach((rm,ri)=>{const P=rm.poly,n=4,cz=rm.H;
 // колонна в комнате 7
 {const r=rooms[7].poly,cx=(r[0][0]+r[2][0])/2+600,cy=(r[0][1]+r[2][1])/2-500,s=250,q=[[cx-s,cy-s],[cx+s,cy-s],[cx+s,cy+s],[cx-s,cy+s]];for(let k=0;k<4;k++){line(T(q[k],0),T(q[(k+1)%4],0));line(T(q[k],2750),T(q[(k+1)%4],2750));}}
 const text=`0\nSECTION\n2\nENTITIES\n${out.join('\n')}\n0\nENDSEC\n0\nEOF\n`;
-require('fs').writeFileSync('../big.dxf',text);
+require('fs').writeFileSync(require('path').join(require('os').tmpdir(),'4meter-tests-big.dxf'),text);
 let t0=Date.now();const f=C.makeFile('../big.dxf',text);C.assemble([f]);const m=C.build([f],{});
 console.log('ms',Date.now()-t0,'area',m.loops.filter(l=>l.kind==='room').reduce((a,l)=>a+l.area,0).toFixed(1),'doors',doors,'notches',notches);
 console.log(m.report.map(r=>r.t).join('\n'));

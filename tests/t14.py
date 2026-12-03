@@ -14,7 +14,7 @@ async def main():
         await pg.evaluate("()=>{const c=S.model.comms.find(c=>c.auto&&c.surface==='wall');S.sel={type:'comm',id:c.id};inspector()}")
         await pg.click('#iNewType'); await pg.fill('#ntName','Вывод под бойлер'); await pg.fill('#ntCode','ВБ'); await pg.click('#ntOk'); await pg.wait_for_timeout(200)
         print(await pg.evaluate("()=>[S.model.comms.find(c=>c.id===S.sel.id).type, CODES['Вывод под бойлер'], S.types.length, [...document.querySelectorAll('#mType option')].some(o=>o.value==='Вывод под бойлер')]"))
-        await pg.screenshot(path='../f1.png', clip={'x':1300,'y':50,'width':300,'height':500})
+        await pg.screenshot(path=__import__('os').path.join(__import__('tempfile').gettempdir(),'4meter-tests-f1.png'), clip={'x':1300,'y':50,'width':300,'height':500})
         await pg.evaluate("()=>{$('cSeams').checked=true;$('cSeams').onchange()}"); await pg.wait_for_timeout(400)
         print(await pg.evaluate("()=>S.model.comms.filter(c=>c.type==='Шов').map(c=>c.surface+' '+c.len)"))
         print(await pg.evaluate("()=>S.model.comms.find(c=>c.type==='Вывод под бойлер')?.type"))

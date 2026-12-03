@@ -16,6 +16,6 @@ async def main():
           draw();let ov=0;for(let i=0;i<boxes.length;i++)for(let j=i+1;j<boxes.length;j++){const a=boxes[i],b=boxes[j];if(Math.abs(a[0]-b[0])<(a[2]+b[2])/2-1&&Math.abs(a[1]-b[1])<(a[3]+b[3])/2-1)ov++}
           window.placer=orig;return {boxes:boxes.length,fails,overlaps:ov}}""")
         print(r)
-        await pg.screenshot(path='../g1.png', clip={'x':300,'y':130,'width':1000,'height':800})
+        await pg.screenshot(path=__import__('os').path.join(__import__('tempfile').gettempdir(),'4meter-tests-g1.png'), clip={'x':300,'y':130,'width':1000,'height':800})
         print('errors',errs); await b.close()
 asyncio.run(main())

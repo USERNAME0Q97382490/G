@@ -14,7 +14,7 @@ async def main():
         await pg.evaluate("()=>{$('sObj').value='Учебный объект'}")
         import time; t=time.time()
         async with pg.expect_download(timeout=120000) as d: await pg.click('#bPdf')
-        dl=await d.value; await dl.save_as('../pdf.zip')
+        dl=await d.value; await dl.save_as(__import__('os').path.join(__import__('tempfile').gettempdir(),'4meter-tests-pdf.zip'))
         print('pdf s', round(time.time()-t,1), await pg.inner_text('#status'))
         print('errors',errs); await b.close()
 asyncio.run(main())
